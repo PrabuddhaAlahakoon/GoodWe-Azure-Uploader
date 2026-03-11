@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "GoodWe Azure Uploader",
+        "description": "Push GoodWe inverter telemetry to Azure CosmosDB or Blob Storage.",
+        "data": {
+          "site_id": "Site ID (unique name for this inverter/site)",
+          "goodwe_entity_prefix": "GoodWe entity prefix (e.g. sensor.goodwe)",
+          "upload_target": "Upload target",
+          "upload_interval": "Upload interval (seconds)",
+          "cosmos_endpoint": "CosmosDB endpoint URL",
+          "cosmos_key": "CosmosDB primary key",
+          "cosmos_database": "CosmosDB database name",
+          "cosmos_container": "CosmosDB container name",
+          "storage_connection_string": "Azure Storage connection string",
+          "storage_container": "Blob Storage container name"
+        }
+      }
+    },
+    "error": {
+      "cosmos_endpoint_required": "CosmosDB endpoint is required for this upload target",
+      "cosmos_connection_failed": "Could not connect to CosmosDB — check endpoint and key",
+      "storage_connection_required": "Storage connection string is required for this upload target",
+      "storage_connection_failed": "Could not connect to Azure Blob Storage — check connection string"
+    },
+    "abort": {
+      "already_configured": "GoodWe Azure Uploader is already configured"
+    }
+  }
+}

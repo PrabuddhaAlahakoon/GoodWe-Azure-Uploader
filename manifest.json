@@ -1,0 +1,14 @@
+{
+  "domain": "goodwe_azure",
+  "name": "GoodWe Azure Uploader",
+  "version": "1.0.0",
+  "documentation": "https://github.com/your-org/goodwe-azure",
+  "dependencies": ["goodwe"],
+  "requirements": [
+    "azure-cosmos==4.7.0",
+    "azure-storage-blob==12.19.0"
+  ],
+  "config_flow": true,
+  "iot_class": "local_polling",
+  "codeowners": ["@your-org"]
+}
